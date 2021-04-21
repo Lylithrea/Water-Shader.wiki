@@ -50,3 +50,5 @@ As expected when the mesh has more vertices the FPS drops, however it's interest
 
 ## Analysis
 
+Like mentioned before, a lot of the values do not impact the FPS significantly except the values "wave tiling" and "wave height". 
+Graph 1 shows how these values on their own do not have a high impact on the FPS, however when looking at graph 2, when those values are combined they have a clear drop in performance. However this is
