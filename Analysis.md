@@ -10,6 +10,13 @@ A few of the functionalities are Refraction, Wave height, Normal mapping, and Fo
 
 ## Performing the tests
 
+For these tests a lot of data was necessary, thus I automated the process. I used [this tutorial](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t=122s) and made some adjustments to it to fit my testing purposes.
+
+I used the following setup to test:
+* CPU: Ryzen 1700 5500k
+* GPU: GTX 1070TI
+* RAM: 64GB GSkill
+* Board: 
 
 ## Comparing
 
@@ -37,3 +44,4 @@ As expected when the mesh has more vertices the FPS drops, however it's interest
 
 
 ## Analysis
+
