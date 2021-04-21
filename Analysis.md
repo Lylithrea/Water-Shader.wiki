@@ -25,6 +25,11 @@ In the second graph, I change the wave height by 5, ranging from 300 to 5. Highe
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834419116700860456/3-Untitled-copy-5.jpg)
 
 But when I combine these 2 values, you can see a clear and harsh decrease in FPS. 
+The graph starts at 10 tilings and 200 wave height. I decrease the wave height value by 10 (thus creating higher waves), once it hits 10 I reset the value to 200, and increase the tiling by 10, this goes on till I hit 150 tilings. You can see clear drops every time the wave height lowers in value.
+
+Now what I have found is quite interesting. I use 2 wave tiling sizes, they use both the same map. Normally 1 of those is set quite big, and the other one quite a bit smaller, this causes a more realistic look. The wave bias decides the more persistent tiling, thus if I would set the bias on 0, you would only see the big waves, and on 0.5 they both are as persistent. 
+I expected to see a bigger FPS drop when I would set the bias on 0.5 because the shader would need to calculate a lot more movement. 
+However, the FPS increasingly got better, especially on high wave height values. Even when increasing the small movements to an enormously high amount it was more FPS performant than with the wave bias on 0.
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834419117128679454/4-Untitled-copy-7.jpg)
 
