@@ -8,10 +8,10 @@ So for this reason I will try to find out the biggest causes of FPS drops within
 I made a water shader with a lot of functionality to check multiple possibilities where the FPS drop can be caused. 
 A few of the functionalities are Refraction, Wave height, Normal mapping, and Foam. Another thing I will test is the size of the plane, and the number of vertices the plane contains. 
 
-To create this shader I used the following tutorials:
-* Refraction
-* Water movement
-* Foam
+To create this shader I used combined multiple tutorials into a single shader, where I used the following tutorials:
+* [Refraction, Foam and Water depth](https://www.youtube.com/watch?v=MHdDUqJHJxM&t=1s)
+* [Water movment](https://www.youtube.com/watch?v=Vg0L9aCRWPE)
+* [Water normal/texture](https://www.youtube.com/watch?v=gRq-IdShxpU)
 
 ## Performing the tests
 
