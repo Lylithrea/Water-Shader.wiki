@@ -34,7 +34,7 @@ The Wave Height variable is a division of the amplitude of the waves as generate
 
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834421207063330836/TilingWaterHeightGraph.png)
-Graph 1: FPS compared against values for 2 Wave Tilings values for 2 biases (Left), FPS compared against values for the Wave Height (Right).
+_Graph 1: FPS compared against values for 2 Wave Tilings values for 2 biases (Left), FPS compared against values for the Wave Height (Right)._
 
 Graph 1 (left) shows how the FPS changes with increasing Wave Tiling values. For each node, the value was increased by 10, which means there are more waves.
 Graph 1 (right) shows how the FPS changes with decreasing the Wave Height value, from 300 to 5.
@@ -42,7 +42,7 @@ By themselves, these values do not impact the FPS in a significant way.
 
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834419116700860456/3-Untitled-copy-5.jpg)
-Graph 2: FPS compared against the combined values of Wave Tilings and Wave Height.
+_Graph 2: FPS compared against the combined values of Wave Tilings and Wave Height._
 
 To test how these variables interact with each other values in steps of 10 for both variables were compared against each other. The graph starts at 10 tilings and 200 Wave Height. Next, the value of the Wave Height is decreased by 10 for each node until the large Wave Height value equals 10. This process is repeated with value increments of 10 for the large Wave Tiling variable up to a maximum value of 150.
 This graph shows that reducing the Wave Height significantly reduces the FPS. Wave Tiling only impacts FPS significantly in the first 4 sets of values before diminishing into insignificant differences.
@@ -53,7 +53,7 @@ This change seen in the different lines is because of the Wave Tiling values. Lo
 
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834419117128679454/4-Untitled-copy-7.jpg)
-Graph 3: FPS compared against the number of vertices.
+_Graph 3: FPS compared against the number of vertices._
 
 As expected when the mesh has more vertices the FPS drops, however it's interesting to see how the 0.5 and 2 million vertices mesh are very close to the same FPS at the start. Even though the red line has 4 times the amount of vertices of the blue line, the green line also has 4 times the amount of vertices of the red line, but the FPS drop is significantly larger. This is likely due to the number of calculations required.
 
