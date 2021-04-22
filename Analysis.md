@@ -2,36 +2,37 @@
 
 ## Description
 
-Shaders are commonly used when materials need to be animated. Like an outline for a character, or a shield that interacts with the environment, or in this case water. In most games, water is a shader because it needs to update a lot of vertices and thus creating an animation will require a lot of CPU power, while a shader runs on the GPU. Since a lot of games contain water, sometimes large pools of water, it will require a carefully made shader.
+Shaders are commonly used when materials need to be animated. Like an outline for a character, or a shield that interacts with the environment, or in this case water. In most games, water is a shader because it needs to update a lot of vertices and thus creating an animation will require a lot of CPU power, while a shader runs on the GPU. 
 
-So for this reason I will try to find out the biggest causes of FPS drops within the water shader.
-I made a water shader with a lot of functionality to check multiple possibilities where the FPS drop can be caused. 
-A few of the functionalities are Refraction, Wave height, Normal mapping, and Foam. Another thing I will test is the size of the plane, and the number of vertices the plane contains. 
+Since a lot of games contain water, it's very important that the shader is made carefully. To be able to do this, you need a good understanding of what impacts the FPS the most. This shader has a lot of public variables to test whether that value has a noticeable impact on the FPS.
 
-To create this shader I combined multiple tutorials into a single shader, where I used the following tutorials:
+A few of the functionalities are Refraction, Wave height, Normal mapping, and Foam. Where this analysis will also cover the plane size and the vertices within the plane. 
+
+This shader has been made by combining the following tutorials:
 * [Refraction, Foam and Water depth](https://www.youtube.com/watch?v=MHdDUqJHJxM&t=1s)
 * [Water movment](https://www.youtube.com/watch?v=Vg0L9aCRWPE)
 * [Water normal/texture](https://www.youtube.com/watch?v=gRq-IdShxpU)
 
 ## Performing the tests
 
-For these tests a lot of data was necessary, thus I automated the process. I used [this tutorial](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t=122s) and made some adjustments to it to fit my testing purposes.
+To fully understand the exact cause of the FPS drops, there was a lot of data to be gathered. To make this easier and faster, the process was automated, this was done by following [this tutorial](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t=122s), with some adjustments to fit the testing.
 
-I used the following setup to test:
+The following setup was used to test:
 * CPU: Ryzen 1700 5500k
 * GPU: GTX 1070TI
 * RAM: 64GB GSkill
-* Board: 
+* MotherBoard: 
 
 ## Comparing
 
-From a lot of variables, there was no noticeable FPS change, even when having extremely high (or low) numbers. However, when I started testing to combine those extreme numbers, I noticed an interesting change in FPS by combing the following values: Wave Tiling and wave height.
+From a lot of variables, there was no noticeable FPS change, even when having extremely high (or low) numbers. However, when those extreme numbers were combined, there was a noticeable change in FPS. This only happened by combing the following values: Wave Tiling and wave height.
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834421207063330836/TilingWaterHeightGraph.png)
 
-When looking at these 2 graphs, there is barely any noticeable difference in the FPS, like mentioned before.
-The first graph shows the FPS when the tiling changes with each node. Each node increases the tiling by 10, which means there are more waves.
+
+The first graph shows the FPS when the tiling changes with each node. Each node increases the tiling by 10, which means there are more waves. 
 In the second graph, I change the wave height by 5, ranging from 300 to 5. Higher values mean lower waves.
+When looking at these 2 graphs, there is barely any noticeable difference in the FPS.
 
 
 ![](https://cdn.discordapp.com/attachments/623251304709357570/834419116700860456/3-Untitled-copy-5.jpg)
