@@ -4,14 +4,22 @@
 
 Shaders are commonly used when materials need to be animated such as an outline for a character, or a shield that interacts with the environment, or in this case water. In most games, water is a shader because it needs to update a lot of vertices and thus creating an animation will require a lot of CPU power, while a shader runs on the GPU. 
 
-Since a lot of games contain water, it's very important that the shader is made carefully. To be able to do this, a good understanding of what impacts the FPS the most is required. This shader contains more than 20 public variables to test whether that value has a noticeable impact on the FPS.
+Since the majority of games contain water with often large bodies of water, it's important to optimize these shaders. Many of these games do not have realistic shaders because of the heavy impact on FPS, and not having enough resources to optimize it(Johannes Sulistyo, 2019). 
+To be able to optimize the shader as good as possible, a good understanding of what impacts the FPS the most is required. This shader contains more than 20 public variables to test whether that value has a noticeable impact on the FPS.
 
 The shader functionalities that were considered are Refraction, Wave height, Tiling, Normal mapping, and Foam. Where this analysis will also cover the plane size and the vertices within the plane. 
 
 This shader has been made by combining the following tutorials:
 * [Refraction, Foam and Water depth](https://www.youtube.com/watch?v=MHdDUqJHJxM&t=1s)
-* [Water movment](https://www.youtube.com/watch?v=Vg0L9aCRWPE)
+* [Water movement](https://www.youtube.com/watch?v=Vg0L9aCRWPE)
 * [Water normal/texture](https://www.youtube.com/watch?v=gRq-IdShxpU)
+
+**Evaluation Proposal:** Compare the impact of different variables of shader on FPS.
+
+* [Unity3D Water Shader Prefab package](https://docs.unity3d.com/530/Documentation/Manual/HOWTO-Water.html)
+* [15 Best Water shader effects within games](https://www.youtube.com/watch?v=eNVOtvqiSOo)
+* [Unrealistic water in games](https://www.quora.com/Why-does-water-in-video-games-look-so-unrealistic-in-every-game)
+
 
 ## Performing the tests
 
