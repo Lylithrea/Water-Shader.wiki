@@ -38,7 +38,6 @@ Graph 1: FPS compared against values for 2 Wave Tilings values for 2 biases (Lef
 
 Graph 1 (left) shows how the FPS changes with increasing Wave Tiling values. For each node, the value was increased by 10, which means there are more waves.
 Graph 1 (right) shows how the FPS changes with decreasing the Wave Height value, from 300 to 5.
-
 By themselves, these values do not impact the FPS in a significant way.
 
 
@@ -64,6 +63,6 @@ As expected when the mesh has more vertices the FPS drops, however it's interest
 It was found that most values, combined or not, do not impact the FPS significantly with the exception of Wave Tiling and Wave Height. 
 These values only impact the FPS significantly when they are combined. Another big factor is the number of vertices, which can result in a significant drop in FPS.
 
-# Discussion
+### Discussion
 
 All of these tests have been done with the system as described above. It can be assumed that similar behaviour will occur when doing these tests on different hardware all be it with varying intensity depending on how powerful the system is. However, this does not guarantee that doing these tests on different hardware will result in similar behaviours. It is possible that other variables have more or less impact on systems using different hardware.
